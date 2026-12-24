@@ -1,44 +1,4 @@
-# The rebuilt site
-
-Eleven static pages: the home page and ten cases. Each one is HTML made at build time, with its stylesheet inside it, one
-font, and one small script (under 3 KB compressed) that adds the parts HTML cannot do. The site works without the script.
-
-    npm ci
-    npm run dev        # http://localhost:5173
-    npm run build      # type-checks, then writes dist/
-    npm test           # regression and stress tests against dist/ (needs Google Chrome)
-    npm run preview    # dist/ served with vercel.json's rules, http://127.0.0.1:4180
-    npm run bench -- before=../old after=.    # both builds under the same conditions
-
-## Where things are
-
-- `src/content/`: every fact, name, link and screen. CONTENT.md is the source; pages hold no copy of their own beyond labels.
-- `src/pages/`: the home and case templates. TSX, rendered once by `src/render.tsx`. React never reaches the browser.
-- `src/client/`: what the script adds. `index` is the home stage, `rule` the three rules, `reel` a case's screens, `reader` the
-  Read to Feed demo, which loads only when it comes near.
-- `src/styles/site.css`: the whole design, in one file.
-- `vite.config.ts`: the plugin that turns the above into files.
-- `public/`: only files a page uses; `node scripts/unused.mjs` fails otherwise. Captures not on the site are in
-  `design/captures/`.
-- `scripts/images.py`: cuts every image size from the full captures and records them in `src/content/images.json`.
-- `scripts/font.py`: cuts the font to the characters in site.css's `unicode-range`. A test fails when copy needs a new one.
-
-## Design
-
-The products are the picture. The page itself is black, white and one typeface; every colour on it is taken from a product and
-appears only on the ground behind that product's screen (`tint` in `src/content/cases.ts`).
-
-On a desktop, the ten names stay put and one frame changes shape between their screens. Moving across the frame scrubs that
-product's screens; the left and right arrow keys do the same. Opening a case carries the frame's screen to the next page.
-Without a mouse, or under 1088 px, the same list becomes tiles, each with a part of the screen that can be read at that size.
-
-- Real screens only, with "Real product screens, invented data." where PRODUCT.md asks for it.
-- Nothing under 16 px outside a product screen, and no text cut with an ellipsis.
-- Motion answers an action. Nothing moves on load, on scroll or by itself. No 3D or particles.
-- 120 to 200 ms for feedback, 300 to 420 ms when something travels. Any movement can be interrupted; the last input wins.
-- Keys do not animate. With reduced motion nothing travels and every state stays reachable.
-
-## Measured against the site it replaces
+# The rebuild, measured against the site it replaced
 
 Commit b3071db against this branch, 2026-12-24. Same machine (macOS, AC power), same Chrome, same local server, runs
 interleaved; medians of 3 runs (case opening: 5, leak: 1 run of 20 visits). The old build ran twice in every round, and

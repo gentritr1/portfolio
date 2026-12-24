@@ -2,7 +2,7 @@
 
 ## What this is
 
-A routed personal portfolio for Gentrit Rashiti, Frontend & Mobile Developer who moved to full stack. Local only for now (no hosting). Built with Vite + React 19 + TypeScript + Tailwind 4 + react-router 7 + `motion` (Framer Motion successor) + Phosphor icons.
+A personal portfolio for Gentrit Rashiti, Frontend & Mobile Developer who moved to full stack, at https://www.gentrit.tech. Static pages built with Vite and TypeScript; React is used only as the template language at build time.
 
 ## Audience
 
