@@ -1,54 +1,49 @@
-import { defineConfig, loadEnv } from "vite";
-import react from "@vitejs/plugin-react";
-import tailwindcss from "@tailwindcss/vite";
+import { defineConfig, runnerImport, type Plugin } from 'vite'
 
-export default defineConfig(({ mode }) => {
-  const env = loadEnv(mode, process.cwd(), [
-    "VITE_SITE_URL",
-    "VERCEL_PROJECT_PRODUCTION_URL",
-    "VITE_VERCEL_PROJECT_PRODUCTION_URL",
-  ]);
-  const productionHost =
-    env.VERCEL_PROJECT_PRODUCTION_URL || env.VITE_VERCEL_PROJECT_PRODUCTION_URL;
-  const site =
-    env.VITE_SITE_URL || (productionHost ? `https://${productionHost}` : "https://www.gentrit.tech");
-  let imageUrl = "/og-image.jpg";
-  if (site) {
-    const url = new URL(site);
-    if (url.protocol !== "https:" && url.protocol !== "http:")
-      throw new Error("VITE_SITE_URL must be an HTTP(S) URL.");
-    imageUrl = new URL("/og-image.jpg", url.origin).href;
-  }
+type Pages = typeof import('./src/render.tsx')
+const PAGES = './src/render.tsx'
 
+/** Where the site lives, for canonical and social URLs. Vercel names the production host at build time. */
+const host = process.env.VERCEL_PROJECT_PRODUCTION_URL
+const origin = new URL(process.env.VITE_SITE_URL || (host ? `https://${host}` : 'https://www.gentrit.tech')).origin
+
+/** Renders every page to a file at build time. React is the template language; none of it reaches the browser. */
+function staticPages(): Plugin {
   return {
-    build: {
-      rolldownOptions: {
-        output: {
-          codeSplitting: {
-            // Keep the already-eager framework stable as more lazy drafts are added.
-            groups: [
-              {
-                name: "react-vendor",
-                test: /[\\/]node_modules[\\/](?:react|react-dom|react-router|scheduler)[\\/]/,
-                tags: ["$initial"],
-              },
-            ],
-          },
-        },
-      },
+    name: 'static-pages',
+    configureServer: (server) => () => {
+      server.middlewares.use(async (req, res, next) => {
+        try {
+          const path = new URL(req.originalUrl ?? '/', origin).pathname
+          if (path.endsWith('.html')) return next()
+          const { render } = (await server.ssrLoadModule(PAGES)) as Pages
+          const page = render(path, origin, '<link rel="stylesheet" href="/src/styles/site.css"><script type="module" src="/src/client/main.ts"></script>')
+          res.statusCode = page.found ? 200 : 404
+          res.setHeader('Content-Type', 'text/html')
+          res.end(await server.transformIndexHtml(path, page.html))
+        } catch (error) { next(error) }
+      })
     },
-    plugins: [
-      react(),
-      tailwindcss(),
-      {
-        name: "portfolio-social-image",
-        transformIndexHtml(html) {
-          return html.replaceAll(
-            'content="/og-image.jpg"',
-            `content="${imageUrl}"`,
-          );
-        },
-      },
-    ],
-  };
-});
+    handleHotUpdate: ({ file, server }) => { if (/\.(tsx|json)$|\/content\//.test(file)) server.ws.send({ type: 'full-reload' }) },
+    async generateBundle(_, bundle) {
+      const { module } = await runnerImport<Pages>(PAGES)
+      let css = '', script = ''
+      for (const [name, file] of Object.entries(bundle)) {
+        if (file.type === 'chunk' && file.isEntry) script = file.fileName
+        // The stylesheet is smaller than one more round trip, so each page carries it.
+        if (file.type === 'asset' && name.endsWith('.css')) { css += file.source; delete bundle[name] }
+      }
+      const head = `<style>${css}</style><script type="module" src="/${script}"></script>`
+      for (const path of [...module.paths, '/404'])
+        this.emitFile({ type: 'asset', fileName: `${path === '/' ? 'index' : path.slice(1)}.html`, source: module.render(path, origin, head).html })
+      this.emitFile({ type: 'asset', fileName: 'sitemap.xml', source: module.sitemap(origin) })
+    },
+  }
+}
+
+export default defineConfig({
+  appType: 'mpa',
+  oxc: { jsx: { runtime: 'automatic' } },
+  build: { modulePreload: false, rolldownOptions: { input: 'src/client/main.ts' } },
+  plugins: [staticPages()],
+})
