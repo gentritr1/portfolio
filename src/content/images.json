@@ -1,0 +1,517 @@
+{
+ "/showcase/care-dashboard/appointments-week.webp": {
+  "w": 2880,
+  "h": 1800,
+  "widths": [
+   1080,
+   1600
+  ],
+  "face": "#ffffff",
+  "narrow": [
+   640,
+   480
+  ]
+ },
+ "/showcase/care-dashboard/overview.webp": {
+  "w": 2880,
+  "h": 1800,
+  "widths": [
+   1080,
+   1600
+  ],
+  "face": "#fcfdfd"
+ },
+ "/showcase/care-dashboard/vitals-graph.webp": {
+  "w": 2880,
+  "h": 1800,
+  "widths": [
+   1080,
+   1600
+  ],
+  "face": "#7d8088"
+ },
+ "/showcase/care-dashboard/claims.webp": {
+  "w": 2880,
+  "h": 1800,
+  "widths": [
+   1080,
+   1600
+  ],
+  "face": "#ffffff"
+ },
+ "/showcase/bayyinah/web-01.webp": {
+  "w": 2880,
+  "h": 1800,
+  "widths": [
+   1080,
+   1600
+  ],
+  "face": "#1f1518",
+  "narrow": [
+   840,
+   630
+  ]
+ },
+ "/showcase/bayyinah/web-02.webp": {
+  "w": 2880,
+  "h": 1800,
+  "widths": [
+   1080,
+   1600
+  ],
+  "face": "#21191c"
+ },
+ "/showcase/bayyinah/web-03.webp": {
+  "w": 2880,
+  "h": 1800,
+  "widths": [
+   1080,
+   1600
+  ],
+  "face": "#251e21"
+ },
+ "/showcase/bayyinah/web-04.webp": {
+  "w": 2880,
+  "h": 1800,
+  "widths": [
+   1080,
+   1600
+  ],
+  "face": "#21191c"
+ },
+ "/showcase/bayyinah/web-05.webp": {
+  "w": 2880,
+  "h": 1800,
+  "widths": [
+   1080,
+   1600
+  ],
+  "face": "#251e21"
+ },
+ "/showcase/bayyinah/web-06.webp": {
+  "w": 2880,
+  "h": 1800,
+  "widths": [
+   1080,
+   1600
+  ],
+  "face": "#1f1518"
+ },
+ "/showcase/design-system/boards/board-02.webp": {
+  "w": 3200,
+  "h": 2000,
+  "widths": [
+   1080,
+   1600
+  ],
+  "face": "#0e0f13"
+ },
+ "/showcase/design-system/boards/board-03.webp": {
+  "w": 3200,
+  "h": 2000,
+  "widths": [
+   1080,
+   1600
+  ],
+  "face": "#0e0f13",
+  "narrow": [
+   840,
+   630
+  ]
+ },
+ "/showcase/design-system/boards/board-04.webp": {
+  "w": 3200,
+  "h": 2000,
+  "widths": [
+   1080,
+   1600
+  ],
+  "face": "#0e1013"
+ },
+ "/showcase/design-system/boards/board-05.webp": {
+  "w": 3200,
+  "h": 2000,
+  "widths": [
+   1080,
+   1600
+  ],
+  "face": "#0e1013"
+ },
+ "/showcase/design-system/boards/board-06.webp": {
+  "w": 3200,
+  "h": 2000,
+  "widths": [
+   1080,
+   1600
+  ],
+  "face": "#0e1013"
+ },
+ "/showcase/design-system/boards/board-07.webp": {
+  "w": 3200,
+  "h": 2000,
+  "widths": [
+   1080,
+   1600
+  ],
+  "face": "#0e1013"
+ },
+ "/showcase/offday/offday-landing-hero.webp": {
+  "w": 2880,
+  "h": 1800,
+  "widths": [
+   1080,
+   1600
+  ],
+  "face": "#fbf8f9"
+ },
+ "/showcase/offday/offday-landing-hero-demo.webp": {
+  "w": 2880,
+  "h": 1800,
+  "widths": [
+   1080,
+   1600
+  ],
+  "face": "#fbf8f9"
+ },
+ "/showcase/offday/offday-desktop-calendar.webp": {
+  "w": 2880,
+  "h": 1800,
+  "widths": [
+   1080,
+   1600
+  ],
+  "face": "#fbf8f9",
+  "narrow": [
+   728,
+   546
+  ]
+ },
+ "/showcase/offday/offday-desktop-approvals.webp": {
+  "w": 2880,
+  "h": 1800,
+  "widths": [
+   1080,
+   1600
+  ],
+  "face": "#fbf8f9"
+ },
+ "/showcase/offday/offday-desktop-request.webp": {
+  "w": 2880,
+  "h": 1800,
+  "widths": [
+   1080,
+   1600
+  ],
+  "face": "#a9a7a8"
+ },
+ "/showcase/offday/offday-desktop-best-dates.webp": {
+  "w": 2880,
+  "h": 1800,
+  "widths": [
+   1080,
+   1600
+  ],
+  "face": "#a9a6a7"
+ },
+ "/showcase/offday/offday-desktop-shifts.webp": {
+  "w": 2880,
+  "h": 1800,
+  "widths": [
+   1080,
+   1600
+  ],
+  "face": "#fbf8f9"
+ },
+ "/showcase/offday/offday-desktop-assistant.webp": {
+  "w": 2880,
+  "h": 1800,
+  "widths": [
+   1080,
+   1600
+  ],
+  "face": "#f8f6f7"
+ },
+ "/showcase/offday/offday-desktop-calendar-dark.webp": {
+  "w": 2880,
+  "h": 1800,
+  "widths": [
+   1080,
+   1600
+  ],
+  "face": "#171013"
+ },
+ "/showcase/offday/offday-landing-rest.webp": {
+  "w": 2880,
+  "h": 1800,
+  "widths": [
+   1080,
+   1600
+  ],
+  "face": "#fbf8f9"
+ },
+ "/showcase/offday/offday-landing-features.webp": {
+  "w": 2880,
+  "h": 1800,
+  "widths": [
+   1080,
+   1600
+  ],
+  "face": "#fbf8f9"
+ },
+ "/showcase/offday/offday-landing-security.webp": {
+  "w": 2880,
+  "h": 1800,
+  "widths": [
+   1080,
+   1600
+  ],
+  "face": "#fbf8f9"
+ },
+ "/showcase/leakscan/leakscan-desktop-hero-scan.webp": {
+  "w": 2880,
+  "h": 1800,
+  "widths": [
+   1080,
+   1600
+  ],
+  "face": "#060b0b"
+ },
+ "/showcase/leakscan/leakscan-desktop-report.webp": {
+  "w": 2880,
+  "h": 1800,
+  "widths": [
+   1080,
+   1600
+  ],
+  "face": "#060b0b",
+  "narrow": [
+   800,
+   600
+  ]
+ },
+ "/showcase/leakscan/leakscan-desktop-report-finding.webp": {
+  "w": 2880,
+  "h": 1800,
+  "widths": [
+   1080,
+   1600
+  ],
+  "face": "#060b0b"
+ },
+ "/showcase/leakscan/leakscan-desktop-report-access.webp": {
+  "w": 2880,
+  "h": 1800,
+  "widths": [
+   1080,
+   1600
+  ],
+  "face": "#060b0b"
+ },
+ "/showcase/leakscan/leakscan-desktop-free-check.webp": {
+  "w": 2880,
+  "h": 1800,
+  "widths": [
+   1080,
+   1600
+  ],
+  "face": "#070c0c"
+ },
+ "/showcase/leakscan/leakscan-desktop-app-scanned.webp": {
+  "w": 2880,
+  "h": 1800,
+  "widths": [
+   1080,
+   1600
+  ],
+  "face": "#060b0b"
+ },
+ "/showcase/leakscan/leakscan-desktop-checks.webp": {
+  "w": 2880,
+  "h": 1800,
+  "widths": [
+   1080,
+   1600
+  ],
+  "face": "#060b0b"
+ },
+ "/showcase/leakscan/leakscan-desktop-inside.webp": {
+  "w": 2880,
+  "h": 1800,
+  "widths": [
+   1080,
+   1600
+  ],
+  "face": "#060b0b"
+ },
+ "/showcase/leakscan/leakscan-desktop-fix.webp": {
+  "w": 2880,
+  "h": 1800,
+  "widths": [
+   1080,
+   1600
+  ],
+  "face": "#060b0b"
+ },
+ "/showcase/leakscan/leakscan-desktop-how.webp": {
+  "w": 2880,
+  "h": 1800,
+  "widths": [
+   1080,
+   1600
+  ],
+  "face": "#060b0b"
+ },
+ "/personal/shots/futurisma-frostline-1.webp": {
+  "w": 2880,
+  "h": 1800,
+  "widths": [
+   1080,
+   1600
+  ],
+  "face": "#29385d"
+ },
+ "/personal/shots/futurisma-frostline-2.webp": {
+  "w": 2880,
+  "h": 1800,
+  "widths": [
+   1080,
+   1600
+  ],
+  "face": "#2b3545",
+  "narrow": [
+   840,
+   630
+  ]
+ },
+ "/personal/shots/futurisma-frostline-3.webp": {
+  "w": 2880,
+  "h": 1800,
+  "widths": [
+   1080,
+   1600
+  ],
+  "face": "#363f61"
+ },
+ "/personal/shots/futurisma-garage.webp": {
+  "w": 2880,
+  "h": 1800,
+  "widths": [
+   1080,
+   1600
+  ],
+  "face": "#334043"
+ },
+ "/showcase/incentiv/web-03.webp": {
+  "w": 2880,
+  "h": 1800,
+  "widths": [
+   1080,
+   1600
+  ],
+  "face": "#111111",
+  "narrow": [
+   840,
+   630
+  ]
+ },
+ "/mobile/reading-1.webp": {
+  "w": 580,
+  "h": 1060,
+  "full": [
+   780,
+   1689
+  ],
+  "face": "#fefefb"
+ },
+ "/mobile/reading-2.webp": {
+  "w": 580,
+  "h": 1060,
+  "full": [
+   780,
+   1689
+  ],
+  "face": "#fbfaf7"
+ },
+ "/mobile/reading-3.webp": {
+  "w": 580,
+  "h": 1060,
+  "full": [
+   780,
+   1689
+  ],
+  "face": "#687278"
+ },
+ "/mobile/reading-4.webp": {
+  "w": 580,
+  "h": 1060,
+  "full": [
+   780,
+   1689
+  ],
+  "face": "#687278"
+ },
+ "/mobile/grocery-1.webp": {
+  "w": 580,
+  "h": 1060,
+  "full": [
+   780,
+   1689
+  ],
+  "face": "#f4f3f3"
+ },
+ "/mobile/grocery-2.webp": {
+  "w": 580,
+  "h": 1060,
+  "full": [
+   780,
+   1689
+  ],
+  "face": "#f0a178"
+ },
+ "/mobile/grocery-3.webp": {
+  "w": 580,
+  "h": 1060,
+  "full": [
+   780,
+   1689
+  ],
+  "face": "#f2eded"
+ },
+ "/mobile/bookstore-1.webp": {
+  "w": 564,
+  "h": 975,
+  "full": [
+   780,
+   1689
+  ],
+  "face": "#ffffff"
+ },
+ "/mobile/bookstore-2.webp": {
+  "w": 564,
+  "h": 975,
+  "full": [
+   780,
+   1689
+  ],
+  "face": "#ffffff"
+ },
+ "/mobile/bookstore-3.webp": {
+  "w": 564,
+  "h": 975,
+  "full": [
+   780,
+   1689
+  ],
+  "face": "#f6f6f6"
+ },
+ "/showcase/bayyinah/store-01.webp": {
+  "w": 778,
+  "h": 1690,
+  "face": "#580e01"
+ },
+ "/showcase/bayyinah/store-02.webp": {
+  "w": 778,
+  "h": 1690,
+  "face": "#591105"
+ }
+}

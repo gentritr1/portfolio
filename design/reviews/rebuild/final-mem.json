@@ -1,0 +1,343 @@
+{
+ "chrome": "159.0.8154.113",
+ "date": "2026-12-24T01:16:58.726Z",
+ "n": 3,
+ "results": {
+  "memory desktop": {
+   "before": {
+    "median": {
+     "heap": 5.121063232421875,
+     "nodes": 1385,
+     "listeners": 317,
+     "renderer": 86.46902465820312,
+     "gpu": 214.46891021728516,
+     "total": 294.7191390991211,
+     "pointedTotal": 351.3910598754883,
+     "scrolledTotal": 563.1411972045898,
+     "scrolledHeap": 5.6905975341796875
+    },
+    "raw": [
+     {
+      "heap": 5.113857269287109,
+      "nodes": 1385,
+      "listeners": 317,
+      "renderer": 77.81277465820312,
+      "gpu": 214.46891021728516,
+      "total": 292.2816848754883,
+      "pointedTotal": 351.3910598754883,
+      "scrolledTotal": 563.1411972045898,
+      "scrolledHeap": 5.683868408203125
+     },
+     {
+      "heap": 5.121063232421875,
+      "nodes": 1385,
+      "listeners": 317,
+      "renderer": 87.32837677001953,
+      "gpu": 215.48453521728516,
+      "total": 302.8129119873047,
+      "pointedTotal": 356.5004348754883,
+      "scrolledTotal": 530.5162200927734,
+      "scrolledHeap": 5.690914154052734
+     },
+     {
+      "heap": 5.121677398681641,
+      "nodes": 1385,
+      "listeners": 317,
+      "renderer": 86.46902465820312,
+      "gpu": 208.25011444091797,
+      "total": 294.7191390991211,
+      "pointedTotal": 348.6566390991211,
+      "scrolledTotal": 601.4067306518555,
+      "scrolledHeap": 5.6905975341796875
+     }
+    ]
+   },
+   "before2": {
+    "median": {
+     "heap": 5.121067047119141,
+     "nodes": 1385,
+     "listeners": 317,
+     "renderer": 82.09402465820312,
+     "gpu": 214.53141021728516,
+     "total": 294.7192077636719,
+     "pointedTotal": 354.85985565185547,
+     "scrolledTotal": 536.2505722045898,
+     "scrolledHeap": 5.691612243652344
+    },
+    "raw": [
+     {
+      "heap": 5.122711181640625,
+      "nodes": 1385,
+      "listeners": 317,
+      "renderer": 74.82842254638672,
+      "gpu": 214.53141021728516,
+      "total": 289.3598327636719,
+      "pointedTotal": 332.2348327636719,
+      "scrolledTotal": 610.9693450927734,
+      "scrolledHeap": 5.691612243652344
+     },
+     {
+      "heap": 5.121067047119141,
+      "nodes": 1385,
+      "listeners": 317,
+      "renderer": 85.64094543457031,
+      "gpu": 209.07826232910156,
+      "total": 294.7192077636719,
+      "pointedTotal": 354.85985565185547,
+      "scrolledTotal": 536.2505722045898,
+      "scrolledHeap": 5.693515777587891
+     },
+     {
+      "heap": 5.1208038330078125,
+      "nodes": 1385,
+      "listeners": 317,
+      "renderer": 82.09402465820312,
+      "gpu": 216.53138732910156,
+      "total": 298.6254119873047,
+      "pointedTotal": 360.0629119873047,
+      "scrolledTotal": 528.4223556518555,
+      "scrolledHeap": 5.687175750732422
+     }
+    ]
+   },
+   "after": {
+    "median": {
+     "heap": 1.0105781555175781,
+     "nodes": 989,
+     "listeners": 12,
+     "renderer": 14.781410217285156,
+     "gpu": 3.8750228881835938,
+     "total": 18.65643310546875,
+     "pointedTotal": 189.84402465820312,
+     "scrolledTotal": 178.70339965820312,
+     "scrolledHeap": 1.1463890075683594
+    },
+    "raw": [
+     {
+      "heap": 1.0105781555175781,
+      "nodes": 989,
+      "listeners": 12,
+      "renderer": 14.781410217285156,
+      "gpu": 3.8750228881835938,
+      "total": 18.65643310546875,
+      "pointedTotal": 189.84402465820312,
+      "scrolledTotal": 183.25027465820312,
+      "scrolledHeap": 1.1465492248535156
+     },
+     {
+      "heap": 1.0105781555175781,
+      "nodes": 989,
+      "listeners": 12,
+      "renderer": 14.656387329101562,
+      "gpu": -3.6874542236328125,
+      "total": 10.96893310546875,
+      "pointedTotal": 178.50025177001953,
+      "scrolledTotal": 173.84400177001953,
+      "scrolledHeap": 1.1463890075683594
+     },
+     {
+      "heap": 1.0105781555175781,
+      "nodes": 989,
+      "listeners": 12,
+      "renderer": 14.968887329101562,
+      "gpu": 3.96875,
+      "total": 18.937637329101562,
+      "pointedTotal": 226.37527465820312,
+      "scrolledTotal": 178.70339965820312,
+      "scrolledHeap": 1.1462326049804688
+     }
+    ]
+   }
+  },
+  "memory phone": {
+   "before": {
+    "median": {
+     "heap": 5.571453094482422,
+     "nodes": 1375,
+     "listeners": 318,
+     "renderer": 51.54705810546875,
+     "gpu": 32.12504577636719,
+     "total": 83.57835388183594,
+     "pointedTotal": 84.32833099365234,
+     "scrolledTotal": 276.8596954345703,
+     "scrolledHeap": 5.6767578125
+    },
+    "raw": [
+     {
+      "heap": 5.555118560791016,
+      "nodes": 1375,
+      "listeners": 318,
+      "renderer": 51.640785217285156,
+      "gpu": 31.93756866455078,
+      "total": 83.57835388183594,
+      "pointedTotal": 84.10960388183594,
+      "scrolledTotal": 272.5628204345703,
+      "scrolledHeap": 5.6767578125
+     },
+     {
+      "heap": 5.589607238769531,
+      "nodes": 1375,
+      "listeners": 318,
+      "renderer": 51.43768310546875,
+      "gpu": 32.12504577636719,
+      "total": 83.56272888183594,
+      "pointedTotal": 103.09397888183594,
+      "scrolledTotal": 276.8596954345703,
+      "scrolledHeap": 5.6742706298828125
+     },
+     {
+      "heap": 5.571453094482422,
+      "nodes": 1375,
+      "listeners": 318,
+      "renderer": 51.54705810546875,
+      "gpu": 32.421897888183594,
+      "total": 83.96895599365234,
+      "pointedTotal": 84.32833099365234,
+      "scrolledTotal": 283.1252975463867,
+      "scrolledHeap": 5.678829193115234
+     }
+    ]
+   },
+   "before2": {
+    "median": {
+     "heap": 5.622768402099609,
+     "nodes": 1375,
+     "listeners": 318,
+     "renderer": 51.703285217285156,
+     "gpu": 33.31254577636719,
+     "total": 85.01583099365234,
+     "pointedTotal": 107.21895599365234,
+     "scrolledTotal": 220.4222412109375,
+     "scrolledHeap": 5.679771423339844
+    },
+    "raw": [
+     {
+      "heap": 5.622768402099609,
+      "nodes": 1375,
+      "listeners": 318,
+      "renderer": 51.00022888183594,
+      "gpu": 29.390647888183594,
+      "total": 80.39087677001953,
+      "pointedTotal": 102.57837677001953,
+      "scrolledTotal": 220.4222412109375,
+      "scrolledHeap": 5.679771423339844
+     },
+     {
+      "heap": 5.634876251220703,
+      "nodes": 1375,
+      "listeners": 318,
+      "renderer": 52.125205993652344,
+      "gpu": 33.59381866455078,
+      "total": 85.71902465820312,
+      "pointedTotal": 108.96902465820312,
+      "scrolledTotal": 217.6253433227539,
+      "scrolledHeap": 5.678741455078125
+     },
+     {
+      "heap": 5.6045379638671875,
+      "nodes": 1375,
+      "listeners": 318,
+      "renderer": 51.703285217285156,
+      "gpu": 33.31254577636719,
+      "total": 85.01583099365234,
+      "pointedTotal": 107.21895599365234,
+      "scrolledTotal": 277.5628204345703,
+      "scrolledHeap": 5.6821746826171875
+     }
+    ]
+   },
+   "after": {
+    "median": {
+     "heap": 1.0537567138671875,
+     "nodes": 989,
+     "listeners": 12,
+     "renderer": 11.453216552734375,
+     "gpu": -10.046875,
+     "total": 1.406341552734375,
+     "pointedTotal": 1.421966552734375,
+     "scrolledTotal": 41.98455810546875,
+     "scrolledHeap": 1.1396598815917969
+    },
+    "raw": [
+     {
+      "heap": 1.0537567138671875,
+      "nodes": 989,
+      "listeners": 12,
+      "renderer": 11.593864440917969,
+      "gpu": -8.828125,
+      "total": 2.7657394409179688,
+      "pointedTotal": 2.6876144409179688,
+      "scrolledTotal": 43.06263732910156,
+      "scrolledHeap": 1.1396598815917969
+     },
+     {
+      "heap": 1.0537567138671875,
+      "nodes": 989,
+      "listeners": 12,
+      "renderer": 11.453216552734375,
+      "gpu": -10.046875,
+      "total": 1.406341552734375,
+      "pointedTotal": 1.421966552734375,
+      "scrolledTotal": 41.98455810546875,
+      "scrolledHeap": 1.1396598815917969
+     },
+     {
+      "heap": 1.0537567138671875,
+      "nodes": 989,
+      "listeners": 12,
+      "renderer": 11.421943664550781,
+      "gpu": -11.6875,
+      "total": -0.26555633544921875,
+      "pointedTotal": -0.15618133544921875,
+      "scrolledTotal": 40.07823944091797,
+      "scrolledHeap": 1.1396598815917969
+     }
+    ]
+   }
+  },
+  "case open and back": {
+   "before": {
+    "median": {
+     "heapKbPerTrip": 17.4376953125,
+     "nodesPerTrip": -0.75,
+     "listenersPerTrip": -0.45
+    },
+    "raw": [
+     {
+      "heapKbPerTrip": 17.4376953125,
+      "nodesPerTrip": -0.75,
+      "listenersPerTrip": -0.45
+     }
+    ]
+   },
+   "before2": {
+    "median": {
+     "heapKbPerTrip": 18.8806640625,
+     "nodesPerTrip": -0.75,
+     "listenersPerTrip": -0.45
+    },
+    "raw": [
+     {
+      "heapKbPerTrip": 18.8806640625,
+      "nodesPerTrip": -0.75,
+      "listenersPerTrip": -0.45
+     }
+    ]
+   },
+   "after": {
+    "median": {
+     "heapKbPerTrip": 0.01484375,
+     "nodesPerTrip": 0,
+     "listenersPerTrip": 0
+    },
+    "raw": [
+     {
+      "heapKbPerTrip": 0.01484375,
+      "nodesPerTrip": 0,
+      "listenersPerTrip": 0
+     }
+    ]
+   }
+  }
+ }
+}
