@@ -1,7 +1,9 @@
 // Captures the refractive engine (the site's home) through CDP. Usage: node cap.mjs <outDir> <plan.json>
 // plan: [{ name, w, h, mobile?, reduced?, nogl?, tensor?, steps: [ {slow: ms} | {click: selector} | {tap: selector} | {key: "Tab"} | {wait: ms} | {eval: js} | {shot: name} ] }]
 import { spawn } from 'node:child_process'
-import { writeFileSync, mkdirSync, readFileSync } from 'node:fs'
+import { writeFileSync, mkdirSync, mkdtempSync, readFileSync, rmSync } from 'node:fs'
+import { tmpdir } from 'node:os'
+import { join } from 'node:path'
 import { setTimeout as sleep } from 'node:timers/promises'
 
 const [out, planFile] = process.argv.slice(2)
@@ -9,12 +11,17 @@ const plan = JSON.parse(readFileSync(planFile, 'utf8'))
 const base = process.env.BASE ?? 'http://localhost:5175'
 mkdirSync(out, { recursive: true })
 const port = 9341
+const profile = mkdtempSync(join(tmpdir(), 'cap-profile-'))
 const chrome = spawn('/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', [
-  '--headless=new', `--remote-debugging-port=${port}`, `--user-data-dir=${out}/profile`, '--use-angle=metal',
+  '--headless=new', `--remote-debugging-port=${port}`, `--user-data-dir=${profile}`, '--use-angle=metal',
   '--window-size=1440,900', '--hide-scrollbars', 'about:blank',
 ], { stdio: 'ignore' })
+// The profile grows to 170 MB and only this run needs it, so it goes however the run ends. SIGKILL, because a Chrome that is
+// still closing writes files back into the folder.
+process.on('exit', () => { chrome.kill('SIGKILL'); rmSync(profile, { recursive: true, force: true, maxRetries: 10, retryDelay: 100 }) })
+for (const signal of ['SIGINT', 'SIGTERM', 'SIGHUP']) process.on(signal, () => process.exit(1))
 const deadline = Date.now() + 30_000
-const die = (m) => { console.error('FAIL', m); chrome.kill(); process.exit(1) }
+const die = (m) => { console.error('FAIL', m); process.exit(1) }
 let target
 while (!target) {
   if (Date.now() > deadline) die('no page target')
@@ -104,5 +111,4 @@ for (const run of plan) {
   await send('Page.removeScriptToEvaluateOnNewDocument', { identifier: init.result.identifier })
 }
 console.log(logs.length ? logs.join('\n') : 'no console errors')
-chrome.kill()
 process.exit(0)
